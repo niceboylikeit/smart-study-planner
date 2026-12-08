@@ -1,7 +1,9 @@
 # smart-study-planner
-Smart Study Planner (Streamlit + Gemini)
+
 Requirements: pip install -r requirements.txt
+
 Run:  streamlit run app.py
+
 Key:  paste it in the sidebar.
 
 How it works
