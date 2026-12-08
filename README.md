@@ -2,7 +2,7 @@
 
 Requirements: pip install -r requirements.txt
 
-Run:  streamlit run app.py
+Run:  streamlit run SA.py
 
 Key:  paste it in the sidebar.
 
